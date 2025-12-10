@@ -1,0 +1,15 @@
+{
+  "name": "gauss",
+  "version": "1.0.0",
+  "description": "Compute Gauss sum n*(n+1)/2 from a number or array-like input.",
+  "main": "gauss.js",
+  "module": "index.mjs",
+  "type": "commonjs",
+  "keywords": ["gauss","sum","math","utility"],
+  "author": "teejcoder",
+  "license": "MIT",
+  "files": ["gauss.js","index.mjs","README.md"],
+  "scripts": {
+    "test": "node test.js"
+  }
+}
